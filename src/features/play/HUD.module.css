@@ -1,0 +1,82 @@
+.hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  padding: env(safe-area-inset-top, 12px) 16px 0;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding-top: 12px;
+}
+
+.scoreBlock {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.scoreValue {
+  font-size: 28px;
+  font-weight: 800;
+  color: #F8FAFC;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.combo {
+  font-size: 14px;
+  font-weight: 700;
+  color: #FDE68A;
+  animation: comboPop 150ms ease;
+}
+
+@keyframes comboPop {
+  0% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+
+.ruleIndicator {
+  padding: 5px 12px;
+  border-radius: 100px;
+  border: 1.5px solid;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  transition: color 200ms, border-color 200ms;
+}
+
+.pauseBtn {
+  pointer-events: all;
+  font-size: 16px;
+  color: rgba(255,255,255,0.4);
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  justify-self: end;
+  letter-spacing: 2px;
+}
+
+.shardRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.shardIcon {
+  font-size: 10px;
+  color: #FDE68A;
+}
+
+.shardCount {
+  font-size: 12px;
+  font-weight: 600;
+  color: #FDE68A;
+}

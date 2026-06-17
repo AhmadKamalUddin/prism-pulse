@@ -1,0 +1,173 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: rgba(14, 15, 20, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 40px 32px env(safe-area-inset-bottom, 40px);
+  animation: fadeIn 250ms ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.newBest {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #FDE68A;
+  margin-bottom: 4px;
+}
+
+.scoreLabel {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: rgba(255,255,255,0.4);
+}
+
+.score {
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #F8FAFC;
+}
+
+.shards {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #FDE68A;
+  font-weight: 600;
+}
+
+.shardIcon {
+  font-size: 10px;
+}
+
+.prevBest {
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+  margin-top: 4px;
+}
+
+.progressSection {
+  width: 100%;
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.progressLabel {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: rgba(255,255,255,0.35);
+  text-transform: uppercase;
+}
+
+.progressName {
+  font-size: 11px;
+  font-weight: 700;
+  color: #FDE68A;
+  letter-spacing: 0.04em;
+}
+
+.progressTrack {
+  height: 5px;
+  border-radius: 100px;
+  background: rgba(255,255,255,0.08);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 100px;
+  background: linear-gradient(90deg, #F59E0B, #FDE68A);
+  transition: width 700ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  min-width: 4px;
+}
+
+.progressMeta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: rgba(255,255,255,0.3);
+  letter-spacing: 0.04em;
+}
+
+.retryBtn {
+  width: 100%;
+  max-width: 280px;
+  padding: 18px;
+  border-radius: 100px;
+  background: var(--color-rule);
+  color: #0E0F14;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  min-height: 56px;
+  transition: transform 80ms ease;
+}
+
+.retryBtn:active {
+  transform: scale(0.96);
+}
+
+.homeBtn {
+  font-size: 14px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.08em;
+  padding: 12px 32px;
+  min-height: 44px;
+}
+
+.dailyBadge {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--color-rule);
+  margin-bottom: 2px;
+}
+
+.leaderboardBtn {
+  width: 100%;
+  max-width: 280px;
+  padding: 14px;
+  border-radius: 100px;
+  background: transparent;
+  border: 2px solid rgba(94, 234, 212, 0.35);
+  color: var(--color-rule);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  min-height: 48px;
+  transition: border-color 80ms ease, background 80ms ease;
+}
+
+.leaderboardBtn:active {
+  background: rgba(94, 234, 212, 0.08);
+  border-color: var(--color-rule);
+}
