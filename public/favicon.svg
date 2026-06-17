@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Dark rounded background -->
+  <rect width="64" height="64" rx="14" fill="#0E0F14"/>
+  <!-- Teal slice: 0° → 120° (top to bottom-right) -->
+  <path d="M 32 32 L 32 6 A 26 26 0 0 1 54.52 45 Z" fill="#5EEAD4" stroke="#0E0F14" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Amber slice: 120° → 240° (bottom-right to bottom-left, passing bottom) -->
+  <path d="M 32 32 L 54.52 45 A 26 26 0 0 1 9.48 45 Z" fill="#F59E0B" stroke="#0E0F14" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Purple slice: 240° → 360° (bottom-left back to top, passing left) -->
+  <path d="M 32 32 L 9.48 45 A 26 26 0 0 1 32 6 Z" fill="#A78BFA" stroke="#0E0F14" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

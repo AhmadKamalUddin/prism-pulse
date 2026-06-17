@@ -1,0 +1,19 @@
+{
+  "name": "Prism Pulse",
+  "short_name": "Prism Pulse",
+  "description": "Rewrite the rules. Survive the shift.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E0F14",
+  "theme_color": "#0E0F14",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
